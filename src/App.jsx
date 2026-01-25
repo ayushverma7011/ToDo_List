@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import Header from "./Header";
-import ToDoItem from "./ToDoItem";
+import Header from "./components/Header";
+import ToDoItem from "./components/ToDoItem";
 
 function App() {
   const [todos, setTodos] = useState([]);
